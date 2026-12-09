@@ -1,0 +1,15 @@
+{
+	"slug": "stand-up",
+	"name": "Stand-Up Comedy",
+	"version": "1.0.0",
+	"blurb": "Stand-up material and joke drafts on social media, dating, Singapore, COVID and everyday absurdities.",
+	"repo": "wolfwdavid/ck-stand-up",
+	"live": "https://wolfwdavid.github.io/ck-stand-up/",
+	"data": {
+		"kind": "collection",
+		"notes": 10,
+		"images": 0,
+		"documents": 0,
+		"media": 0
+	}
+}
